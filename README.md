@@ -2,7 +2,7 @@
 Let me introduce myself...
 
 **Suviksha Pathariya**  
-**DATA ENGINEER & BI DEVELOPER** 
+**DATA ENGINEER** 
 [📧 Email Me](mailto:suvikshapathariya45@gmail.com)
 
 ## 🌟 About Me
